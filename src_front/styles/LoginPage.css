@@ -1,0 +1,51 @@
+.login-container{
+   /* padding-top: 100px; */
+   padding: 115px;
+ background-image: linear-gradient(rgba(233, 224, 224, 0.5),rgba(246, 239, 239, 0.6)), url("https://th.bing.com/th/id/OIP.dgGpHnhX39XHyG4ZmtOKlQHaHa?w=128&h=150&c=6&o=5&dpr=1.5&pid=1.7");
+  background-size:auto;
+  background-position: center;
+  background-repeat: repeat;
+  min-height: 100vh;
+ padding-bottom: 10px;
+    position: relative;
+
+}
+/* .login-container::before{
+  content: "";
+  position: fixed;
+  background: url("https://th.bing.com/th/id/OIP.dgGpHnhX39XHyG4ZmtOKlQHaHa?w=128&h=150&c=6&o=5&dpr=1.5&pid=1.7") repeat center;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+.login-container::after{
+  content: "";
+  position: fixed;
+  background: url("https://th.bing.com/th/id/OIP.dgGpHnhX39XHyG4ZmtOKlQHaHa?w=128&h=150&c=6&o=5&dpr=1.5&pid=1.7") repeat center;
+  top: 0;
+  left: 0;
+  z-index: -1;
+} */
+
+.login-box{
+ background-blend-mode:hard-light;
+ height: 430px;
+ border: 3px solid;
+ border-color: rgb(147, 129, 129);
+ border-radius: 15px;
+ background-color: rgb(233, 239, 236);
+
+}
+
+.ultra-bold{
+  text-align: center;
+  font-weight: 700;
+  text-decoration: solid;
+  color: rgb(0, 0, 0);
+margin-top: 98px;
+  width: 100%;
+  
+  height: 25px;
+  text-align: center;
+}
+

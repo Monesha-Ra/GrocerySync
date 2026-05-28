@@ -1,0 +1,28 @@
+export const Messages = {
+
+    Search_Product_Not_Found: "Sorry product not available",
+    Dietary_preference_add: "Dietary preference added successfully",
+    Custom_preference_add: "Custom dietary preference added successfully",
+    Custom_preference_add_invalid:"Only alphabets are allowed",
+    Product_List_Add: "Product added to list",
+    List_creation: "Shopping list created successfully",
+    List_sharing: "List shared successfully",
+    Email_format_error: "Email must be in format name@gs.com",
+    Email_requied: "Email is required",
+    List_sharing_error: "Something went wrong,Failed to share shopping list",
+    List_delete_success: "Shopping List deleted successfully",
+    List_delete_error: "Error deleting shopping list",
+    List_loading_error: "Something went wrong,Unable to load shopping list",
+    Note_update_success: "Note updated successfully",
+    Note_update_error: "Something went wrong,Failed to edit note",
+    Note_add_success: "Note added successfully",
+    Note_Empty: "Note cannot be empty",
+    Note_add_error: "Something went wrong,unable to add a note",
+    Qty_non_zero:"Quantity cannot be zero,delete the whole item",
+    Qty_update:"Updated quantity successfully",
+    Item_delete:"Deleted item successfully",
+    Template_to_list:"added to shopping list",
+    Template_to_list_error:"Something went wrong,Failed to create shopping list",
+    Budget_update_success:"Budget updated successfully",
+    Budget_not_set:"Budget is not set"
+};

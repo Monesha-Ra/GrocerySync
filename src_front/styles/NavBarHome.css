@@ -1,0 +1,55 @@
+.nav-hover {
+  position: relative;
+  transition: 0.3s;
+}
+
+.nav-hover:hover {
+  color: #198754 !important;
+ 
+}
+
+.nav-hover::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #198754;
+  transition: 0.3s;
+}
+
+.nav-hover:hover::after {
+  width: 100%;
+}
+
+
+.icon-hover {
+  font-size: 1.3rem;
+  transition: 0.3s;
+  
+}
+.bi-box-arrow-left{
+color: red;
+}
+.icon-hover:hover {
+  transform: scale(1.2);
+  color: #198754 !important;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(187, 226, 203, 0.85) !important;
+
+} 
+
+.navbar-top {
+  background: linear-gradient(180deg, #1c380f, #70ec87);
+  
+
+
+} 
+
+ .navbar-brand{
+    color: #198754;
+}
